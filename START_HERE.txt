@@ -1,0 +1,9 @@
+1. Extract ZIP and open ThreatIQ folder in VS Code.
+2. PowerShell:
+py -m venv venv
+.\venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+streamlit run app.py
+3. Open http://localhost:8501
+Admin: admin / Admin@123 // demo
+Analyst: analyst / Analyst@123 // demo
