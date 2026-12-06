@@ -1,4 +1,4 @@
-# AegisSOC
+# ThreatIQ
 
 ## Run on Windows PowerShell
 ```powershell
