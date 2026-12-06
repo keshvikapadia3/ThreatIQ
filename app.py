@@ -14,7 +14,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-DB = "data/aegissoc.db"
+DB = "data/threatiqdb.db"
 os.makedirs("data", exist_ok=True)
 
 st.set_page_config(
